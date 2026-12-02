@@ -2,13 +2,13 @@
 
 Repository cermin resmi distribusi **SnapyLane** oleh snapywm.
 
-## Versi Terbaru (v0.3.5)
+## Versi Terbaru (v0.3.6)
 
 - **Setup Installer (Inno Setup 6)**: [SnapyLane_Setup.exe](latest/SnapyLane_Setup.exe)
-- **Versi Aktif**: `0.3.5`
+- **Versi Aktif**: `0.3.6`
 
-### SHA-256 Checksum (v0.3.5)
-- `SnapyLane-v0.3.5-setup.exe`: `0FA5B83B5AB655AF6F273EE3E3B4E39FCCB1D6D0506C8949CEC5BA9AFA92CA39`
+### SHA-256 Checksum (v0.3.6)
+- `SnapyLane-v0.3.6-setup.exe`: `C930ACA609A0C194FCDBD8F2333D91EA07B9C9CF8184897102CD5D54E024FF18`
 
 ## Arsip Versi (mulai v0.2.0)
 Tersedia di direktori [archive/](archive/).
