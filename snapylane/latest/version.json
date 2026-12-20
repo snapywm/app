@@ -1,6 +1,6 @@
 {
-    "version":  "0.5.4",
-    "published_at":  "2026-12-19T11:36:50Z",
+    "version":  "0.5.5",
+    "published_at":  "2026-12-20T10:58:23Z",
     "installer_url":  "https://github.com/snapywm/app/raw/main/snapylane/latest/SnapyLane_Setup.exe",
-    "sha256_setup":  "0F0372D7A0C4CAC3EACB1171AEC93F07937C3A36C3F4781820D20930D7307721"
+    "sha256_setup":  "964D845304AAF96FFD67208FBDE920C941CCFC2F58C681FB6F2AB3958087BCFB"
 }
